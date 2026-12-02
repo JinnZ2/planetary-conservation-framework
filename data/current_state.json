@@ -1,7 +1,7 @@
 {
   "metadata": {
     "framework_version": "0.1.0",
-    "last_updated": "2026-04-10",
+    "last_updated": "2026-12-02",
     "license": "CC BY-SA 4.0",
     "notes": "Current state of all constraint parameters. Update regularly."
   },
@@ -83,6 +83,29 @@
     "notes": "WMO 2025: EEI at 65-year record high. Rate of ocean heat uptake more than doubled from 1960-2005 to 2005-2025. CO2 updated 2026-08-25 from 423.9 (WMO) to 425.6 (BAMS State of the Climate in 2025) — see legacy/README.md entry 4.",
     "source": "BAMS State of the Climate in 2025 (36th annual, August 2026) for CO2; WMO State of the Global Climate 2025 (March 2026) for EEI and temperature; von Schuckmann et al. 2023; Loeb et al. 2021",
     "as_of": "2026-08"
+  },
+  "observed_climate_monthly": {
+    "_comment": "Monthly global surface air temperature records. A monthly value is a different measurand from the annual anomaly (earth_energy_imbalance.temperature_anomaly_c_2025) and from the long-term average the Paris goal refers to; do not substitute one for another. Entries marked PRELIMINARY are placeholders to be superseded (not deleted) when the C3S monthly bulletin publishes; record the replacement in legacy/README.md.",
+    "baseline_period": "1850-1900",
+    "dataset": "ERA5 (Copernicus C3S / ECMWF)",
+    "2026-11": {
+      "status": "PRELIMINARY",
+      "anomaly_c": 2.05,
+      "anomaly_c_range_reported": [2.04, 2.05],
+      "first_month_on_record_at_or_above_2c": true,
+      "record_span": "1,043 months since 1940",
+      "prior_monthly_record_c": 1.77,
+      "prior_monthly_record_month": "2023-12",
+      "days_at_or_above_2c": 15,
+      "peak_daily_anomaly_c": 2.3,
+      "peak_daily_date": "2026-11-28",
+      "context": "record El Nino on top of the long-term trend; ENSO is common-mode, see infrastructure-stability-model ledger F-015",
+      "not_a_paris_breach": "the Paris goal refers to a long-term average; one month above 2 C does not cross it",
+      "source": "Preliminary ERA5 analyses reported 2026-12-01/02: Z. Hausfather, The Climate Brink, 'The first month above 2C' (2.05 C, 1,043 months, prior record 1.77 C Dec 2023, 15 days >= 2 C, peak 2.3 C on Nov 28); New Scientist analysis of C3S data for 1-29 Nov (2.04 C). Official C3S monthly bulletin: VOID (not yet published).",
+      "official_c3s_value_c": null,
+      "recorded": "2026-12-02",
+      "supersede_when": "C3S publishes its November 2026 surface air temperature bulletin"
+    }
   },
   "observed_climate_2025": {
     "_comment": "Mirrors src/planetary_constants.CLIMATE_2025, which is the single source of truth. Drift-tested by TestClimate2025.test_current_state_json_matches_canonical.",
