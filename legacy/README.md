@@ -285,3 +285,38 @@ attribution cannot be casual about which year a source describes.
 **Standing lesson:** a duplicated constant is a latent falsification, waiting
 for one copy to be updated. Both copies agreed right up until the moment one of
 them was right.
+
+---
+
+### 5. November 2026 monthly temperature: preliminary superseded by the C3S bulletin
+
+**Status:** superseded: the PRELIMINARY value is replaced by the official one, and kept.
+**Dated:** 2026-12-10. **Superseded by:** the C3S monthly bulletin
+"Surface air temperature for November 2026",
+https://climate.copernicus.eu/surface-air-temperature-november-2026
+(dated 10 December 2026 on https://climate.copernicus.eu/climate-bulletins; the
+bulletin page itself states no date).
+
+`data/current_state.json` → `observed_climate_monthly["2026-11"]` was recorded on
+2026-12-02 as PRELIMINARY, with `"official_c3s_value_c": null`.
+
+- Preliminary value: **2.05 °C** above 1850–1900 (New Scientist,
+  https://www.newscientist.com/article/2601517-november-was-the-first-ever-month-to-breach-2c-warming-benchmark/;
+  the entry's `source` string also records Z. Hausfather, The Climate Brink, 2.05 °C, and a
+  New Scientist analysis of 1–29 Nov at 2.04 °C).
+- Official value: **2.05 °C** above the estimated 1850–1900 pre-industrial average
+  for the month (C3S bulletin, ERA5). The bulletin also gives 1.16 °C above 1991–2020.
+- Difference (official − preliminary): **0.00 °C**. The official value is not
+  below 2.0 °C.
+
+The preliminary `anomaly_c`, `anomaly_c_range_reported` and `source` stay in the
+entry unchanged, labelled as the superseded preliminary values. `status` is now
+OFFICIAL. Its `source` string still says "Official C3S monthly bulletin: VOID (not
+yet published)". That was true on 2026-12-02 and is left as written, so this
+ledger entry and `status_history` carry the correction.
+
+**Not reconciled here.** The preliminary entry's `prior_monthly_record_c: 1.77`
+(Dec 2023) is relative to 1850–1900. The bulletin's "previous record of 0.93 °C"
+(September 2023) is relative to 1991–2020. These are different baselines, so they
+are not compared here. The bulletin's 15 days at or above 2 °C and its daily peak
+of 2.30 °C on 28 November match the preliminary entry.
