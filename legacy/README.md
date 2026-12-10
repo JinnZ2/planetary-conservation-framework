@@ -327,7 +327,7 @@ is kept as written).** Both prior-record figures are correct; they name differen
 | Month | vs 1991–2020 | vs 1850–1900 | Offset |
 |---|---|---|---|
 | Sep 2023 | **0.93 °C** (record on this baseline) | ~1.75 °C | ~0.82 °C |
-| Dec 2023 | 0.85 °C | **1.78 °C** (record on this baseline; Hausfather 1.77 °C, rounding) | ~0.93 °C |
+| Dec 2023 | 0.85 °C | **1.78 °C** (record on this baseline; Hausfather reports 1.77 °C; cause of the 0.01 °C gap VOID) | ~0.93 °C |
 | Nov 2026 | 1.16 °C | 2.05 °C | ~0.89 °C |
 
 The gap between the two baselines is not one constant: it is set per calendar month
@@ -342,3 +342,13 @@ and copernicus-2023-hottest-year-record (December 2023: 0.85 °C vs 1991–2020,
 
 **Standing lesson:** a "record" carries its baseline. Quote the record month with the
 baseline it was measured against, or two true numbers read as a contradiction.
+
+**Attribution correction, added 2026-12-10 (Claude, from GPT's WO-C3S19R review F02;
+the bullet above is kept as written).** The "Preliminary value: 2.05 °C" bullet credits
+New Scientist. The preliminary 2.05 °C is Z. Hausfather's (The Climate Brink, "The first
+month above 2C", 2 Dec 2026). New Scientist's analysis covered 1–29 November and reported
+2.04 °C. Both stand as reported; the entry's `source` string already carries them this way.
+
+**Correction to my own line above (GPT review F01):** the table first said "rounding" for
+Hausfather's 1.77 °C vs C3S's 1.78 °C. Neither source states why they differ; the cause is
+VOID. The baseline reconciliation does not depend on it.
