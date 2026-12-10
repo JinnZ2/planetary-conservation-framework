@@ -89,7 +89,9 @@
     "baseline_period": "1850-1900",
     "dataset": "ERA5 (Copernicus C3S / ECMWF)",
     "2026-11": {
-      "status": "PRELIMINARY",
+      "status": "OFFICIAL",
+      "status_history": "PRELIMINARY (recorded 2026-12-02) -> OFFICIAL (2026-12-10, C3S monthly bulletin)",
+      "superseded_preliminary": "anomaly_c, anomaly_c_range_reported and source below are the superseded PRELIMINARY values, kept unchanged as precedent; the official figure is official_c3s_value_c",
       "anomaly_c": 2.05,
       "anomaly_c_range_reported": [2.04, 2.05],
       "first_month_on_record_at_or_above_2c": true,
@@ -102,7 +104,15 @@
       "context": "record El Nino on top of the long-term trend; ENSO is common-mode, see infrastructure-stability-model ledger F-015",
       "not_a_paris_breach": "the Paris goal refers to a long-term average; one month above 2 C does not cross it",
       "source": "Preliminary ERA5 analyses reported 2026-12-01/02: Z. Hausfather, The Climate Brink, 'The first month above 2C' (2.05 C, 1,043 months, prior record 1.77 C Dec 2023, 15 days >= 2 C, peak 2.3 C on Nov 28); New Scientist analysis of C3S data for 1-29 Nov (2.04 C). Official C3S monthly bulletin: VOID (not yet published).",
-      "official_c3s_value_c": null,
+      "official_c3s_value_c": 2.05,
+      "official_c3s_baseline": "estimated 1850-1900 pre-industrial average for the month",
+      "official_c3s_value_vs_1991_2020_c": 1.16,
+      "official_c3s_bulletin_url": "https://climate.copernicus.eu/surface-air-temperature-november-2026",
+      "official_c3s_published": "2026-12-10",
+      "official_c3s_published_source": "date shown on https://climate.copernicus.eu/climate-bulletins (November 2026 highlights); the bulletin page itself states no date",
+      "official_minus_preliminary_c": 0.0,
+      "official_recorded": "2026-12-10",
+      "prior_record_reconciliation": "RECONCILED 2026-12-10 (Claude): 1.77 C and 0.93 C are both correct and name different months. vs 1850-1900 the prior record month is Dec 2023 (C3S 1.78 C; Hausfather reports 1.77 C; cause of the 0.01 C difference: VOID, not established by either source); vs 1991-2020 it is Sep 2023 (0.93 C). Same months on the other baseline: Sep 2023 ~1.75 C vs 1850-1900, Dec 2023 0.85 C vs 1991-2020. The 1850-1900 to 1991-2020 offset differs by month (Sep ~0.82 C, Dec ~0.93 C), so each baseline crowns a different record month. Sources: climate.copernicus.eu/surface-air-temperature-september-2023; climate.copernicus.eu/surface-air-temperature-december-2023; climate.copernicus.eu/copernicus-2023-hottest-year-record; WMO September 2023 release (1.75 C).",
       "recorded": "2026-12-02",
       "supersede_when": "C3S publishes its November 2026 surface air temperature bulletin"
     }
