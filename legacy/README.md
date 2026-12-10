@@ -320,3 +320,25 @@ ledger entry and `status_history` carry the correction.
 (September 2023) is relative to 1991–2020. These are different baselines, so they
 are not compared here. The bulletin's 15 days at or above 2 °C and its daily peak
 of 2.30 °C on 28 November match the preliminary entry.
+
+**Reconciliation, added 2026-12-10 (Claude; the "Not reconciled here" paragraph above
+is kept as written).** Both prior-record figures are correct; they name different months.
+
+| Month | vs 1991–2020 | vs 1850–1900 | Offset |
+|---|---|---|---|
+| Sep 2023 | **0.93 °C** (record on this baseline) | ~1.75 °C | ~0.82 °C |
+| Dec 2023 | 0.85 °C | **1.78 °C** (record on this baseline; Hausfather 1.77 °C, rounding) | ~0.93 °C |
+| Nov 2026 | 1.16 °C | 2.05 °C | ~0.89 °C |
+
+The gap between the two baselines is not one constant: it is set per calendar month
+from that month's 1850–1900 estimate. December's gap is larger than September's, so
+September 2023 tops the 1991–2020 series while December 2023 tops the 1850–1900 series.
+No conflict between the preliminary entry and the bulletin.
+
+Sources (C3S unless noted): surface-air-temperature-september-2023 (0.93 °C);
+WMO release on September 2023 (~1.75 °C vs 1850–1900); surface-air-temperature-december-2023
+and copernicus-2023-hottest-year-record (December 2023: 0.85 °C vs 1991–2020, 1.78 °C vs
+1850–1900); surface-air-temperature-november-2026 (1.16 / 2.05 °C).
+
+**Standing lesson:** a "record" carries its baseline. Quote the record month with the
+baseline it was measured against, or two true numbers read as a contradiction.
