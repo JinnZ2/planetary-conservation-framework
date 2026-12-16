@@ -5,7 +5,7 @@
 Physics-based constraint framework for evaluating space infrastructure proposals against Earth's planetary margins. Models space data centers, orbital manufacturing, and heavy-lift launch programs as thermodynamically coupled systems with hard ecological boundaries. Version 0.1.0.
 
 **Language:** Python 3.11 (pure standard library — zero external dependencies)
-**License:** CC BY-SA 4.0
+**License:** CC0 1.0 Universal
 
 ## Repository Structure
 

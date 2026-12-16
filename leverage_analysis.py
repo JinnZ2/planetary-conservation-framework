@@ -39,7 +39,7 @@ constraint code the checker uses.
 
 stdlib only. No dependencies.
 
-Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+CC0 1.0 Universal (public domain dedication)
 """
 
 import sys

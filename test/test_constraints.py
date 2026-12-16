@@ -1,7 +1,7 @@
 """
 Basic tests for constraint evaluation.
 
-Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+CC0 1.0 Universal (public domain dedication)
 Copyright (c) 2026 JinnZ2
 """
 

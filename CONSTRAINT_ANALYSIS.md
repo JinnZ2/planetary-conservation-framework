@@ -2,7 +2,7 @@
 
 **Version:** 0.1.0
 **Date:** 2026-02-27
-**License:** CC BY-SA 4.0
+**License:** CC0 1.0 Universal
 **Authors:** JinnZ2, with analytical support from Claude (Anthropic)
 
 ---

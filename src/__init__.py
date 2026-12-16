@@ -4,7 +4,7 @@ Planetary Conservation Framework
 A physics-based constraint system for evaluating space infrastructure
 proposals against Earth's remaining planetary margins.
 
-Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+CC0 1.0 Universal (public domain dedication)
 Copyright (c) 2026 JinnZ2
 """
 

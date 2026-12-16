@@ -4,7 +4,7 @@ The Seven Conservation Laws — constraint classes for planetary boundary enforc
 Each constraint tracks: current margin, consumption rate, time to binding,
 and cascade coupling to other constraints.
 
-Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+CC0 1.0 Universal (public domain dedication)
 Copyright (c) 2026 JinnZ2
 """
 
