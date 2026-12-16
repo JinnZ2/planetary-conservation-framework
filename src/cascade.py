@@ -4,7 +4,7 @@ Coupled feedback loop engine.
 Models the cascade interactions between subsystem constraints.
 When one constraint degrades, it affects others through defined coupling paths.
 
-Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+CC0 1.0 Universal (public domain dedication)
 Copyright (c) 2026 JinnZ2
 """
 

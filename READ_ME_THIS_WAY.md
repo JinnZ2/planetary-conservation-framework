@@ -67,3 +67,5 @@ is the one request, not an additional license condition.
 
 ## In this repo
 This repository has mixed license declarations. This reading layer applies only to materials explicitly identified as CC0. Other material is identified as CC BY-SA 4.0 in LICENSE and README.md; check individual file notices. This layer does not relicense other material.
+
+Dated clarification 2026-12-16: the repository root `LICENSE` is now CC0 1.0 Universal for all owner work (owner decision). Copies obtained earlier keep their earlier terms; see `LICENSE_HISTORY.md`.

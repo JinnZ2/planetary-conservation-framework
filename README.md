@@ -252,7 +252,7 @@ snippet and paste what it printed, not what it should print.
 
 ## License
 
-Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+CC0 1.0 Universal (public domain dedication)
 
 
 <!-- independent-audit-project-v0.1 -->

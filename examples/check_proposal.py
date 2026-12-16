@@ -5,7 +5,7 @@ Example: Check a space data center proposal against planetary constraints.
 Usage:
     python -m examples.check_proposal
 
-Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+CC0 1.0 Universal (public domain dedication)
 Copyright (c) 2026 JinnZ2
 """
 
