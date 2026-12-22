@@ -204,6 +204,25 @@ any irreversible planetary process.
 - At 5,000 methane launches/year: BC = 250,000 kg/year (25% of ceiling)
 - At current SRB rates, alumina already approaching threshold
 
+*Correction and update, 2026-12-21 (the four lines above are kept as written):*
+- **Launch soot:** a 2026 study projects launch black carbon of about 870 t/yr by 2029
+  (Barker, Marais et al., *Earth's Future*, doi:10.1029/2025EF007229; read via press
+  release 2026-05-14 only, VERIFY at source). Against the ≤ 10⁶ kg/yr ceiling above, that
+  is ~87% of the ceiling (DERIVED), not "well below". The ~5,000 kg/yr figure above has no
+  source in this file.
+- **Alumina, a second source:** re-entering satellites burn up into aluminium oxide:
+  about 17 t in 2022, with large-constellation scenarios above 360 t/yr (Ferreira et al.
+  2024, *Geophysical Research Letters*; ABSTRACT). The 360 t/yr scenario is ~3.6× the
+  ≤ 10⁵ kg/yr ceiling (DERIVED). The SRB line above counts launch exhaust only; re-entry
+  is not in it.
+- **Ozone channel caution:** one 2025 study finds the dynamical effect of alumina weakens the
+  Southern Hemisphere polar vortex, opposite in sign to a simple nucleation reading
+  (Maloney et al., *JGR Atmospheres* 2025, doi:10.1029/2024JD042442; via NOAA release,
+  PRESS). The ceiling's basis ("ozone depletion nucleation threshold") is unsourced here: VOID.
+- **Heat context:** Earth's energy imbalance has about doubled since the early 2000s
+  (Loeb et al. 2024, ABSTRACT). Newest heat and El Niño findings, with gaps:
+  Mathematical-collapse-prevention-model `docs/HEAT_ENSO_UPDATE_2026-12-21.md`.
+
 **Key concern:** These are accumulation ceilings, not annual flow rates.
 BC has a residence time of months to years at altitude. Cumulative
 loading matters more than annual injection rate for long-term effects.
